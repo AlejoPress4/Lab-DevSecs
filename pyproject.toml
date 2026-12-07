@@ -1,0 +1,17 @@
+[project]
+name = "lab-programacion-segura"
+version = "1.0.0"
+description = "Laboratorio de Programación Segura: Suite Criptográfica moderna y Defensa en Profundidad contra SQL Injection"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=44.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
